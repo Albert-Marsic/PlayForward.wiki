@@ -11,7 +11,7 @@
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
 
-##### Tim: <TG07.1>
-##### Ime tima
+##### Tim: <TG01.4>
+##### Ime tima: legionari
 
 ##### Nastavnik: Vlado Sruk
