@@ -9,7 +9,7 @@
 # Programsko inženjerstvo ak.god 2024./2025
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
-# Naziv projekta
+# PlayForward
 
 ##### Tim: <TG01.4>
 ##### Legionari
