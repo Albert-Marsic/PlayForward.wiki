@@ -9,9 +9,9 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 * Datum: 9. listopada 2025.
 * Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
 * Teme sastanka:
-> * međusobno upoznavanje članova tima i odabir voditelja tima
-> * podjela uloga
-> * rasprava oko zadatka
+ * međusobno upoznavanje članova tima i odabir voditelja tima
+ * podjela uloga
+ * rasprava oko zadatka
 
 
 # Plan rada
