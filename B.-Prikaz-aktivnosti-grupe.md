@@ -1,4 +1,4 @@
-#Dnevnik sastajanja
+# Dnevnik sastajanja
 
 1. sastanak
 * Datum: 9. listopada 2025.
