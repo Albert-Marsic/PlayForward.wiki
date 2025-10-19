@@ -8,6 +8,12 @@
   * podjela uloga
   * rasprava oko zadatka
 
+2. sastanak
+* Datum: 19. listopada 2025.
+* Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić
+* Teme sastanka:
+  * odabir tehnologija
+  * raspodjela zadataka (wiki, kanban, prezentacija)
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
