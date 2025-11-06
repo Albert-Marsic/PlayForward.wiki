@@ -15,6 +15,25 @@
   * odabir tehnologija
   * raspodjela zadataka (wiki, kanban, prezentacija)
 
+3. sastanak
+* Datum: 24. listopada 2025.
+* Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
+* Teme sastanka:
+  * konzultacije s asistentom i demonstratorom na laboratorijskoj vježbi
+
+4. sastanak
+* Datum: 26. listopada 2025.
+* Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
+* Teme sastanka:
+  * dogovorena klijent-poslužitelj arhitektura
+  * podjela novih zadataka
+
+5. sastanak
+* Datum: 31. listopada 2025.
+* Prisustvovali: A.Maršić, M.Vrbovčan
+* Teme sastanka:
+  * konzultacije s asistentom i demonstratorom na laboratorijskoj vježbi
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
