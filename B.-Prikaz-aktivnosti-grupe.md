@@ -81,8 +81,8 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 
 | Aktivnost                          | P.Modrić | F.Radovanović | H.Juračić | F.Tojčić | A.boban | A.Maršić | M.Vrbovčan |
 |:----------------------------------:|:--------:|:-------------:|:---------:|:--------:|:-------:|:--------:|:----------:|
-| Upravljanje projektom              |          |               |           | 4        |         |          |            |
-| Opis projektnog zadatka            |          |               |           | 1        |         |          |            |
+| Upravljanje projektom              |          |               | 4         | 4        |         |          |            |
+| Opis projektnog zadatka            |          |               | 1         | 1        |         |          |            |
 | Funkcionalni zahtjevi              |          |               |           | 0.5      |         |          |            |
 | Opis pojedinih obrazaca            |          |               |           | 1        |         |          |            |
 | Dijagram obrazaca                  |          |               |           | 7        |         |          |            |
@@ -94,7 +94,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Dijagram stanja                    |          |               |           |          |         |          |            |
 | Dijagram aktivnosti                |          |               |           |          |         |          |            |
 | Dijagram komponenti                |          |               |           |          |         |          |            |
-| Korištene tehnologije i alati      |          |               |           | 1        |         |          |            |
+| Korištene tehnologije i alati      |          |               | 2         | 1        |         |          |            |
 | Ispitivanje programskog rješenja   |          |               |           |          |         |          |            |
 | Dijagram razmještaja               |          |               |           |          |         |          |            |
 | Upute za puštanje u pogon          |          |               |           |          |         |          |            |
@@ -102,7 +102,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Zaključak i budući rad             |          |               |           |          |         |          |            |
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
 | Backend                            |          |               |           |          |         |          |            |
-| Frontend                           |          |               | 12        |          |         |          |            |
+| Frontend                           |          |               | 10        |          |         |          |            |
 | Izrada baze podataka               |          |               |           |          |         |          |            |
 | Spajanje s bazom podataka          |          |               |           |          |         |          |            |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
