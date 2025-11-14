@@ -106,6 +106,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Izrada baze podataka               |          |               |           |          |         |          |            |
 | Spajanje s bazom podataka          |          |               |           |          |         |          |            |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
+| Deployment                         |          |               |           |          |         |          |            |
 
 
 # Dijagram pregleda promjena 
