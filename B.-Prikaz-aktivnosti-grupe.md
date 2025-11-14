@@ -81,30 +81,30 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 
 | Aktivnost                          | P.Modrić | F.Radovanović | H.Juračić | F.Tojčić | A.Boban | A.Maršić | M.Vrbovčan |
 |:----------------------------------:|:--------:|:-------------:|:---------:|:--------:|:-------:|:--------:|:----------:|
-| Upravljanje projektom              | 1        | 0.5           | 4         | 4        |         |          |  0.5       |
-| Opis projektnog zadatka            |          |               | 1         | 1        |         |          |            |
+| Upravljanje projektom              | 1        | 0.5           | 4         | 4        |4        |          |  0.5       |
+| Opis projektnog zadatka            |          |               | 1         | 1        |1        |          |            |
 | Funkcionalni zahtjevi              |          | 7             |           | 0.5      |         |          |            |
 | Opis pojedinih obrazaca            |          | 4             |           | 1        |         |          |            |
 | Dijagram obrazaca                  |          |               |           | 7        |         |          |            |
 | Sekvencijski dijagrami             |          |               |           | 10       |         |          |            |
 | Opis ostalih zahtjeva              |          | 3             |           | 1        |         |          |            |
-| Arhitektura i dizajn sustava       |          |               | 0.5       | 1        |         |          |            | 
+| Arhitektura i dizajn sustava       |          |               | 0.5       | 1        |1        |          |            | 
 | Baza podataka                      |          | 4             |           |          |         |          |            |
-| Dijagram razreda                   |          |               |           |          |         |          |            |
+| Dijagram razreda                   |          |               |           |          |1        |          |            |
 | Dijagram stanja                    |          |               |           |          |         |          |            |
 | Dijagram aktivnosti                |          |               |           |          |         |          |            |
 | Dijagram komponenti                |          |               |           |          |         |          |            |
-| Korištene tehnologije i alati      |          |               | 1.5       | 1        |         |          | 0.5        |
+| Korištene tehnologije i alati      |          |               | 1.5       | 1        |5        |          | 0.5        |
 | Ispitivanje programskog rješenja   |          |               |           |          |         |          |            |
 | Dijagram razmještaja               |          |               |           |          |         |          |            |
 | Upute za puštanje u pogon          |          |               |           |          |         |          |            |
 | Dnevnik sastajanja                 |          |               |           | 0.5      |         |          |            |
 | Zaključak i budući rad             |          |               |           |          |         |          |            |
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
-| Backend                            |          |               |           |          |         |          | 1          |
+| Backend                            |          |               |           |          |10       |          | 1          |
 | Frontend                           |          |               | 10        |          |         |          | 15         |
 | Izrada baze podataka               | 0.5      | 4             |           |          |         |          |            |
-| Spajanje s bazom podataka          | 0.5      |               |           |          |         |          |  0.5       |
+| Spajanje s bazom podataka          | 0.5      |               |           |          |5        |          |  0.5       |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
 | Deployment                         | 15       |               |           |          |         |          |  0.5       |
 
