@@ -88,13 +88,13 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Dijagram obrazaca                  |          |               |           | 7        |         |          |            |
 | Sekvencijski dijagrami             |          |               |           | 10       |         |          |            |
 | Opis ostalih zahtjeva              |          |               |           | 1        |         |          |            |
-| Arhitektura i dizajn sustava       |          |               | 1         | 1        |         |          |            | 
+| Arhitektura i dizajn sustava       |          |               | 0.5       | 1        |         |          |            | 
 | Baza podataka                      |          |               |           |          |         |          |            |
 | Dijagram razreda                   |          |               |           |          |         |          |            |
 | Dijagram stanja                    |          |               |           |          |         |          |            |
 | Dijagram aktivnosti                |          |               |           |          |         |          |            |
 | Dijagram komponenti                |          |               |           |          |         |          |            |
-| Korištene tehnologije i alati      |          |               | 2         | 1        |         |          |            |
+| Korištene tehnologije i alati      |          |               | 1         | 1        |         |          |            |
 | Ispitivanje programskog rješenja   |          |               |           |          |         |          |            |
 | Dijagram razmještaja               |          |               |           |          |         |          |            |
 | Upute za puštanje u pogon          |          |               |           |          |         |          |            |
@@ -102,7 +102,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Zaključak i budući rad             |          |               |           |          |         |          |            |
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
 | Backend                            |          |               |           |          |         |          |            |
-| Frontend                           |          |               | 9         |          |         |          |            |
+| Frontend                           |          |               | 9.5       |          |         |          |            |
 | Izrada baze podataka               |          |               |           |          |         |          |            |
 | Spajanje s bazom podataka          |          |               |           |          |         |          |            |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
