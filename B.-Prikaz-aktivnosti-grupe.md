@@ -7,6 +7,7 @@
   * međusobno upoznavanje članova tima i odabir voditelja tima
   * podjela uloga
   * rasprava oko zadatka
+
 Zapisnik sastanka:
 https://docs.google.com/document/d/1dE3nf2cIgtuT45w3CPWNyp1C9KR-neHdNBPj_Tmtct4/edit?usp=drive_link
 2. sastanak
