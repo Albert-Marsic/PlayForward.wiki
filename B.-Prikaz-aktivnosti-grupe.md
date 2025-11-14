@@ -102,7 +102,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Zaključak i budući rad             |          |               |           |          |         |          |            |
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
 | Backend                            |          |               |           |          |         |          |            |
-| Frontend                           |          |               | 10        |          |         |          |            |
+| Frontend                           |          |               | 9         |          |         |          |            |
 | Izrada baze podataka               |          |               |           |          |         |          |            |
 | Spajanje s bazom podataka          |          |               |           |          |         |          |            |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
