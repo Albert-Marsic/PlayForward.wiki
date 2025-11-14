@@ -10,6 +10,7 @@
 
 Zapisnik sastanka:
 https://docs.google.com/document/d/1dE3nf2cIgtuT45w3CPWNyp1C9KR-neHdNBPj_Tmtct4/edit?usp=drive_link
+
 2. sastanak
 * Datum: 19. listopada 2025.
 * Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić
