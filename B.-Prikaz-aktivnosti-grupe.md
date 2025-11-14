@@ -94,7 +94,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Dijagram stanja                    |          |               |           |          |         |          |            |
 | Dijagram aktivnosti                |          |               |           |          |         |          |            |
 | Dijagram komponenti                |          |               |           |          |         |          |            |
-| Korištene tehnologije i alati      |          |               | 1         | 1        |         |          |            |
+| Korištene tehnologije i alati      |          |               | 1.5       | 1        |         |          |            |
 | Ispitivanje programskog rješenja   |          |               |           |          |         |          |            |
 | Dijagram razmještaja               |          |               |           |          |         |          |            |
 | Upute za puštanje u pogon          |          |               |           |          |         |          |            |
@@ -102,7 +102,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Zaključak i budući rad             |          |               |           |          |         |          |            |
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
 | Backend                            |          |               |           |          |         |          |            |
-| Frontend                           |          |               | 9.5       |          |         |          |            |
+| Frontend                           |          |               | 10        |          |         |          |            |
 | Izrada baze podataka               |          |               |           |          |         |          |            |
 | Spajanje s bazom podataka          |          |               |           |          |         |          |            |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
