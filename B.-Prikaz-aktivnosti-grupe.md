@@ -103,8 +103,8 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
 | Backend                            |          |               |           |          |         |          | 1          |
 | Frontend                           |          |               | 10        |          |         |          | 15         |
-| Izrada baze podataka               |          |               |           |          |         |          |            |
-| Spajanje s bazom podataka          |          |               |           |          |         |          |  0.5       |
+| Izrada baze podataka               | 0.5      |               |           |          |         |          |            |
+| Spajanje s bazom podataka          | 0.5      |               |           |          |         |          |  0.5       |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
 | Deployment                         | 15       |               |           |          |         |          |  0.5       |
 
