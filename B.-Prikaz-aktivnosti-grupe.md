@@ -7,14 +7,16 @@
   * međusobno upoznavanje članova tima i odabir voditelja tima
   * podjela uloga
   * rasprava oko zadatka
-
+Zapisnik sastanka:
+https://docs.google.com/document/d/1dE3nf2cIgtuT45w3CPWNyp1C9KR-neHdNBPj_Tmtct4/edit?usp=drive_link
 2. sastanak
 * Datum: 19. listopada 2025.
 * Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić
 * Teme sastanka:
   * odabir tehnologija
   * raspodjela zadataka (wiki, kanban, prezentacija)
-
+Zapisnik sastanka:
+https://docs.google.com/document/d/1yyc8T7HnIzNGklB317YmwLva-J-bdoaahtotCBO5Aow/edit?usp=sharing
 3. sastanak
 * Datum: 24. listopada 2025.
 * Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
@@ -27,7 +29,8 @@
 * Teme sastanka:
   * dogovorena klijent-poslužitelj arhitektura
   * podjela novih zadataka
-
+Zapisnik sastanka:
+https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/edit?usp=sharing
 5. sastanak
 * Datum: 31. listopada 2025.
 * Prisustvovali: A.Maršić, M.Vrbovčan
