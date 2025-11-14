@@ -88,7 +88,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Dijagram obrazaca                  |          |               |           | 7        |         |          |            |
 | Sekvencijski dijagrami             |          |               |           | 10       |         |          |            |
 | Opis ostalih zahtjeva              |          |               |           | 1        |         |          |            |
-| Arhitektura i dizajn sustava       |          |               |           | 1        |         |          |            | 
+| Arhitektura i dizajn sustava       |          |               | 1         | 1        |         |          |            | 
 | Baza podataka                      |          |               |           |          |         |          |            |
 | Dijagram razreda                   |          |               |           |          |         |          |            |
 | Dijagram stanja                    |          |               |           |          |         |          |            |
@@ -102,7 +102,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Zaključak i budući rad             |          |               |           |          |         |          |            |
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
 | Backend                            |          |               |           |          |         |          |            |
-| Frontend                           |          |               |           |          |         |          |            |
+| Frontend                           |          |               | 12        |          |         |          |            |
 | Izrada baze podataka               |          |               |           |          |         |          |            |
 | Spajanje s bazom podataka          |          |               |           |          |         |          |            |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
