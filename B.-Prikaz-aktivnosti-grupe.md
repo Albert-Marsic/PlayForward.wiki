@@ -81,7 +81,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 
 | Aktivnost                          | P.Modrić | F.Radovanović | H.Juračić | F.Tojčić | A.Boban | A.Maršić | M.Vrbovčan |
 |:----------------------------------:|:--------:|:-------------:|:---------:|:--------:|:-------:|:--------:|:----------:|
-| Upravljanje projektom              | 1        | 0.5           | 4         | 4        |4        |    9     |  0.5       |
+| Upravljanje projektom              | 1        | 0.5           | 1         | 4        |4        |    9     |  0.5       |
 | Opis projektnog zadatka            |          |               | 1         | 1        |1        |          |            |
 | Funkcionalni zahtjevi              |          | 7             |           | 0.5      |         |          |            |
 | Opis pojedinih obrazaca            |          | 4             |           | 1        |         |          |            |
@@ -102,7 +102,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Zaključak i budući rad             |          |               |           |          |         |          |            |
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
 | Backend                            |          |               |           |          |10       |    20    | 1          |
-| Frontend                           |          |               | 10        |          |         |          | 15         |
+| Frontend                           |          |               | 12        |          |         |          | 15         |
 | Izrada baze podataka               | 0.5      | 4             |           |          |         |          |            |
 | Spajanje s bazom podataka          | 0.5      |               |           |          |5        |    1     |  0.5       |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
