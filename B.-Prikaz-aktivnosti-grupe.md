@@ -17,8 +17,10 @@ https://docs.google.com/document/d/1dE3nf2cIgtuT45w3CPWNyp1C9KR-neHdNBPj_Tmtct4/
 * Teme sastanka:
   * odabir tehnologija
   * raspodjela zadataka (wiki, kanban, prezentacija)
+
 Zapisnik sastanka:
 https://docs.google.com/document/d/1yyc8T7HnIzNGklB317YmwLva-J-bdoaahtotCBO5Aow/edit?usp=sharing
+
 3. sastanak
 * Datum: 24. listopada 2025.
 * Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
@@ -31,13 +33,43 @@ https://docs.google.com/document/d/1yyc8T7HnIzNGklB317YmwLva-J-bdoaahtotCBO5Aow/
 * Teme sastanka:
   * dogovorena klijent-poslužitelj arhitektura
   * podjela novih zadataka
+
 Zapisnik sastanka:
 https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/edit?usp=sharing
+
 5. sastanak
 * Datum: 31. listopada 2025.
 * Prisustvovali: A.Maršić, M.Vrbovčan
 * Teme sastanka:
   * konzultacije s asistentom i demonstratorom na laboratorijskoj vježbi
+
+6. sastanak
+* Datum: 6. studenog 2025.
+* Prisustvovali: F.Radovanović, F.Tojčić
+* Teme sastanka:
+  * pregled dokumentacije
+
+7. sastanak
+* Datum: 7. studenog 2025.
+* Prisustvovali: P.Modrić, F.Tojčić
+* Teme sastanka:
+  * pregled dijagrama obrazaca i sekvencijskih dijagrama s asistentom
+
+8. sastanak
+* Datum: 11. studenog 2025.
+* Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
+* Teme sastanka:
+  * finalna podjela poslova za backend, frontend, deployment
+
+9. sastanak
+* Datum: 14. studenog 2025.
+* Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
+* Teme sastanka:
+  * pregled napravljenog s asistentom i demonstratorom na zadnjoj laboratorijskoj vježbi
+  * Podjela završnih zadataka:
+    * Frontend: dodavanje objave, brisanje i popis igračaka
+    * Backend: dodavanje nove funkcionalnosti, popravak dijagrama razreda
+    * Dokumentacija: popravak dijagrama obrazaca i dovršavanje arhitekture
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
@@ -47,37 +79,33 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+| Aktivnost                          | P.Modrić | F.Radovanović | H.Juračić | F.Tojčić | A.boban | A.Maršić | M.Vrbovčan |
+|:----------------------------------:|:--------:|:-------------:|:---------:|:--------:|:-------:|:--------:|:----------:|
+| Upravljanje projektom              |          |               |           | 4        |         |          |            |
+| Opis projektnog zadatka            |          |               |           | 1        |         |          |            |
+| Funkcionalni zahtjevi              |          |               |           | 0.5      |         |          |            |
+| Opis pojedinih obrazaca            |          |               |           | 1        |         |          |            |
+| Dijagram obrazaca                  |          |               |           | 7        |         |          |            |
+| Sekvencijski dijagrami             |          |               |           | 10       |         |          |            |
+| Opis ostalih zahtjeva              |          |               |           | 1        |         |          |            |
+| Arhitektura i dizajn sustava       |          |               |           | 1        |         |          |            | 
+| Baza podataka                      |          |               |           |          |         |          |            |
+| Dijagram razreda                   |          |               |           |          |         |          |            |
+| Dijagram stanja                    |          |               |           |          |         |          |            |
+| Dijagram aktivnosti                |          |               |           |          |         |          |            |
+| Dijagram komponenti                |          |               |           |          |         |          |            |
+| Korištene tehnologije i alati      |          |               |           | 1        |         |          |            |
+| Ispitivanje programskog rješenja   |          |               |           |          |         |          |            |
+| Dijagram razmještaja               |          |               |           |          |         |          |            |
+| Upute za puštanje u pogon          |          |               |           |          |         |          |            |
+| Dnevnik sastajanja                 |          |               |           | 0.5      |         |          |            |
+| Zaključak i budući rad             |          |               |           |          |         |          |            |
+| Popis literature                   |          |               |           | 0.1      |         |          |            |
+| Backend                            |          |               |           |          |         |          |            |
+| Frontend                           |          |               |           |          |         |          |            |
+| Izrada baze podataka               |          |               |           |          |         |          |            |
+| Spajanje s bazom podataka          |          |               |           |          |         |          |            |
+| Izrada prezentacije                |          |               |           |          |         |          |            |
 
 
 # Dijagram pregleda promjena 
