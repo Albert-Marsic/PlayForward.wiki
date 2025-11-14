@@ -81,7 +81,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 
 | Aktivnost                          | P.Modrić | F.Radovanović | H.Juračić | F.Tojčić | A.boban | A.Maršić | M.Vrbovčan |
 |:----------------------------------:|:--------:|:-------------:|:---------:|:--------:|:-------:|:--------:|:----------:|
-| Upravljanje projektom              |          |               | 4         | 4        |         | 10       |  0.5       |
+| Upravljanje projektom              | 1        |               | 4         | 4        |         |          |  0.5       |
 | Opis projektnog zadatka            |          |               | 1         | 1        |         |          |            |
 | Funkcionalni zahtjevi              |          |               |           | 0.5      |         |          |            |
 | Opis pojedinih obrazaca            |          |               |           | 1        |         |          |            |
@@ -101,10 +101,10 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Dnevnik sastajanja                 |          |               |           | 0.5      |         |          |            |
 | Zaključak i budući rad             |          |               |           |          |         |          |            |
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
-| Backend                            |          |               |           |          |         | 20       | 1          |
+| Backend                            |          |               |           |          |         |          | 1          |
 | Frontend                           |          |               | 10        |          |         |          | 15         |
 | Izrada baze podataka               |          |               |           |          |         |          |            |
-| Spajanje s bazom podataka          |          |               |           |          |         | 2        |  0.5       |
+| Spajanje s bazom podataka          |          |               |           |          |         |          |  0.5       |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
 | Deployment                         | 15       |               |           |          |         |          |  0.5       |
 
