@@ -113,7 +113,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 
 | Aktivnost                          | P.Modrić | F.Radovanović | H.Juračić | F.Tojčić | A.Boban | A.Maršić | M.Vrbovčan |
 |:----------------------------------:|:--------:|:-------------:|:---------:|:--------:|:-------:|:--------:|:----------:|
-| Upravljanje projektom              | 1        | 1             | 1         | 4        | 4       |    9     |  0.5       |
+| Upravljanje projektom              | 1        | 1             | 1         | 4        | 4       |    14    |  0.5       |
 | Opis projektnog zadatka            |          |               | 1         | 1        | 1       |          |            |
 | Funkcionalni zahtjevi              |          | 9             |           | 0.5      |         |          |            |
 | Opis pojedinih obrazaca            |          | 5             |           | 1        |         |          |            |
@@ -136,6 +136,6 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Backend                            |          | 4             | 3         |          | 35      |    50    | 1          |
 | Frontend                           |          |               | 42        |          |         |          | 15         |
 | Izrada baze podataka               | 0.5      | 4             |           |          |         |          |            |
-| Spajanje s bazom podataka          | 0.5      |               |           |          | 5       |    1     |  0.5       |
-| Izrada prezentacije                |          |               |           |          |         |          |            |
-| Deployment                         | 19       |               |           |          |         |          |  0.5       |
+| Spajanje s bazom podataka          | 0.5      |               |           |          | 5       |    2     |  0.5       |
+| Izrada prezentacije                |          |               |           |          |         |   0.5    |            |
+| Deployment                         | 19       |               |           |          |         |    4     |  0.5       |
