@@ -25,6 +25,6 @@
 |  0.23 | Upute za puštanje u pogon - backend                           | Ante Boban                       | 23.01.2026. |
 |  0.24 | Konačna baza podataka                                         | Filip Radovanović                | 23.01.2026. |
 |  0.25 | Dnevnik promjena dokumentacije                                | Filip Radovanović                | 23.01.2026. |
-|  0.26 | Ispitivanje programskog rješenja                              |                                  | 23.01.2026. |
+|  0.26 | Ispitivanje programskog rješenja                              | Patrik Modrić                    | 23.01.2026. |
 |  0.27 | Dijagram razmještaja i dijagram komponenti                    |                                  | 23.01.2026. |
 |  0.28 | Zaključak i budući rad                                        |                                  | 23.01.2026. |
