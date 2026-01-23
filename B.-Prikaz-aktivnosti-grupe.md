@@ -71,6 +71,38 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
     * Backend: dodavanje nove funkcionalnosti, popravak dijagrama razreda
     * Dokumentacija: popravak dijagrama obrazaca i dovršavanje arhitekture
 
+10. sastanak
+* Datum: 5. prosinca 2025.
+* Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
+* Teme sastanka:
+  * daljnji planovi za projekt
+
+11. sastanak
+* Datum: 12. prosinca 2025.
+* Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
+* Teme sastanka:
+  * konzultacije s asistentom i demosom što nije bilo dobro kod prve predaje
+
+12. sastanak
+* Datum: 6. siječnja 2026.
+* Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
+* Teme sastanka:
+  * podjela zadataka
+  * dogovor kako dovršiti projekt
+
+13. sastanak
+* Datum: 14. siječnja 2025.
+* Prisustvovali: P.Modrić, H.Juračić, A.Boban, A.Maršić, M.Vrbovčan
+* Teme sastanka:
+  * dogovor između backenda i frontenda
+
+14. sastanak
+* Datum: 23. siječnja 2025.
+* Prisustvovali: P.Modrić, F.Radovanović, H.Juračić, F.Tojčić, A.Boban, A.Maršić, M.Vrbovčan
+* Teme sastanka:
+  * finalna podjela zadataka: wiki, paypal (backend), ...
+  * dogovor što još sve treba doraditi
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
