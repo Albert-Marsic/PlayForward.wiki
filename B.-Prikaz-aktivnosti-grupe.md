@@ -123,19 +123,37 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Arhitektura i dizajn sustava       |          | 4             | 1         | 1        | 1       |          |            | 
 | Baza podataka                      |          | 4             |           |          |         |          |            |
 | Dijagram razreda                   |          |               |           |          | 1       |          |            |
-| Dijagram stanja                    |          |               |           |          | 1       |          |            |
-| Dijagram aktivnosti                |          |               |           |          |         |          |            |
+| Dijagram stanja                    |          |               |           | 3        | 1       |          |            |
+| Dijagram aktivnosti                |          |               |           | 3        |         |          |            |
 | Dijagram komponenti                |          |               | 2         |          |         |          |            |
-| Korištene tehnologije i alati      |          | 3             | 1.5       | 1        | 5       |          | 3.5        |
+| Korištene tehnologije i alati      |          | 3             | 1.5       | 2        | 5       |          | 3.5        |
 | Ispitivanje programskog rješenja   | 9        |               |           |          |         |          |            |
 | Dijagram razmještaja               |          | 1             |           |          |         |          |            |
-| Upute za puštanje u pogon          | 0.5      |               |           |          |         |          |            |
-| Dnevnik sastajanja                 |          |               |           | 0.5      |         |          |            |
-| Zaključak i budući rad             |          |               |           |          |         |          |            |
+| Upute za puštanje u pogon          | 0.5      |               |           | 0.5      |         |          |            |
+| Dnevnik sastajanja                 |          |               |           | 2        |         |          |            |
+| Zaključak i budući rad             |          |               |           | 1        |         |          |            |
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
 | Backend                            |          | 4             | 3         |          | 35      |    50    | 9          |
 | Frontend                           |          |               | 42        |          |         |          | 30         |
 | Izrada baze podataka               | 0.5      | 4             |           |          |         |          |            |
 | Spajanje s bazom podataka          | 0.5      |               |           |          | 5       |    2     |  1.5       |
-| Izrada prezentacije                |          |               |           |          |         |   0.5    |            |
+| Izrada prezentacije                |          |               |           | 0.5      |         |   0.5    |            |
 | Deployment                         | 19       |               |           |          |         |    4     |  0.5       |
+
+
+# Dijagram pregleda promjena
+<img width="1200" height="512" alt="Commits over time" src="https://github.com/user-attachments/assets/9e93e815-8efa-4ceb-9d5b-5c0116fb7c59" />
+<img width="1200" height="256" alt="hrvojejuracic&#39;s Commits" src="https://github.com/user-attachments/assets/a61e9c82-ea9e-42b1-a475-dfdeb8cbd026" />
+<img width="1200" height="256" alt="Albert-Marsic&#39;s Commits" src="https://github.com/user-attachments/assets/5520e6e4-4127-4924-97b7-b1b6ff31b815" />
+<img width="1200" height="256" alt="papi-5&#39;s Commits" src="https://github.com/user-attachments/assets/1431d26d-d21b-43d7-8149-d291a007dbe7" />
+<img width="1200" height="256" alt="filiptojcic&#39;s Commits" src="https://github.com/user-attachments/assets/a35bdf59-31a3-44cb-99c3-4eddcb8cfc1c" />
+<img width="1200" height="256" alt="ab010404&#39;s Commits" src="https://github.com/user-attachments/assets/135885e3-1b0a-4c74-8d89-68edcc916010" />
+<img width="1200" height="256" alt="ficoki&#39;s Commits" src="https://github.com/user-attachments/assets/59b09e9c-2282-4e31-b2ab-42c82e5405e7" />
+<img width="1200" height="256" alt="MartinVrbovcan&#39;s Commits" src="https://github.com/user-attachments/assets/41108699-2aaa-4024-b921-6a27cb459d19" />
+
+
+
+# Ključni izazovi i rješenja
+
+Glavni izazovi su bili kašnjenja u razvoju, učenje novih tehnologija i rukovanje s vremenom.
+Rješenja su bila timski rad i složnost.
