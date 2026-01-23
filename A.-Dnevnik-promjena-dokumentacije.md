@@ -2,7 +2,10 @@
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Uspostavljen repozitorij  | Albert Maršić | 7.10.2025. |
 |  0.2 | Napravljen wiki           | Filip Tojčić | 10.10.2025. |
-|      |                           |              |             |
+|  0.3 | Dopunjena stranica Home   | Filip Tojčić | 16.10.2025. |
+|  0.3 | Opis projektnog zadatka   | Filip Tojčić | 23.10.2025. |
+|  0.3 | Opis projektnog zadatka   | Filip Tojčić | 23.10.2025. |
+|  0.3 | Opis projektnog zadatka   | Filip Tojčić | 23.10.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
