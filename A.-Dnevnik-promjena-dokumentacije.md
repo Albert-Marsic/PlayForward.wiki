@@ -26,5 +26,6 @@
 |  0.24 | Konačna baza podataka                                         | Filip Radovanović                | 23.01.2026. |
 |  0.25 | Dnevnik promjena dokumentacije                                | Filip Radovanović                | 23.01.2026. |
 |  0.26 | Ispitivanje programskog rješenja                              | Patrik Modrić                    | 23.01.2026. |
-|  0.27 | Dijagram razmještaja i dijagram komponenti                    |                                  | 23.01.2026. |
-|  0.28 | Zaključak i budući rad                                        |                                  | 23.01.2026. |
+|  0.27 | Dijagram komponenti                                           | Ante Boban i Hrvoje Juračić      | 23.01.2026. |
+|  0.28 | Dijagram razmještaja                                          | Filip Radovanović                | 23.01.2026. |
+|  0.29 | Zaključak i budući rad                                        | Filip Tojčić                     | 23.01.2026. |
