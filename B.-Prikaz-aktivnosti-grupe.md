@@ -127,7 +127,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Dijagram aktivnosti                |          |               |           |          |         |          |            |
 | Dijagram komponenti                |          |               | 2         |          |         |          |            |
 | Korištene tehnologije i alati      |          |               | 1.5       | 1        | 5       |          | 0.5        |
-| Ispitivanje programskog rješenja   | 10       |               |           |          |         |          |            |
+| Ispitivanje programskog rješenja   | 9        |               |           |          |         |          |            |
 | Dijagram razmještaja               |          |               |           |          |         |          |            |
 | Upute za puštanje u pogon          | 0.5      |               |           |          |         |          |            |
 | Dnevnik sastajanja                 |          |               |           | 0.5      |         |          |            |
