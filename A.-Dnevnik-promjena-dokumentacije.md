@@ -1,8 +1,8 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
+|  0.1 | Uspostavljen repozitorij  | Albert Maršić | 7.10.2025. |
+|  0.2 | Napravljen wiki           | Filip Tojčić | 10.10.2025. |
+|      |                           |              |             |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
