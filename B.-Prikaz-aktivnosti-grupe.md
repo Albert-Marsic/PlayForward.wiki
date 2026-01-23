@@ -103,12 +103,6 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
   * finalna podjela zadataka: wiki, paypal (backend), ...
   * dogovor što još sve treba doraditi
 
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
-
 # Tablica aktivnosti
 
 | Aktivnost                          | P.Modrić | F.Radovanović | H.Juračić | F.Tojčić | A.Boban | A.Maršić | M.Vrbovčan |
