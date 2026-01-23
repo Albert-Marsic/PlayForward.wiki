@@ -23,7 +23,8 @@
 |  0.21 | Upute za puštanje u pogon                                     | Filip Tojčić                     | 22.01.2026. |
 |  0.22 | Popravak sekvencijskih i dijagrama obrazaca uporabe           | Filip Tojčić                     | 22.01.2026. |
 |  0.23 | Upute za puštanje u pogon - backend                           | Ante Boban                       | 23.01.2026. |
-|  0.24 | Dnevnik promjena dokumentacije                                | Filip Radovanović                | 23.01.2026. |
-|  0.25 | Ispitivanje programskog rješenja                              |                                  | 23.01.2026. |
-|  0.26 | Dijagram razmještaja i dijagram komponenti                    |                                  | 23.01.2026. |
-|  0.27 | Zaključak i budući rad                                        |                                  | 23.01.2026. |
+|  0.24 | Konačna baza podataka                                         | Filip Radovanović                | 23.01.2026. |
+|  0.25 | Dnevnik promjena dokumentacije                                | Filip Radovanović                | 23.01.2026. |
+|  0.26 | Ispitivanje programskog rješenja                              |                                  | 23.01.2026. |
+|  0.27 | Dijagram razmještaja i dijagram komponenti                    |                                  | 23.01.2026. |
+|  0.28 | Zaključak i budući rad                                        |                                  | 23.01.2026. |
