@@ -125,7 +125,7 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Dijagram razreda                   |          |               |           |          | 1       |          |            |
 | Dijagram stanja                    |          |               |           |          |         |          |            |
 | Dijagram aktivnosti                |          |               |           |          |         |          |            |
-| Dijagram komponenti                |          |               |           |          |         |          |            |
+| Dijagram komponenti                |          |               | 2         |          |         |          |            |
 | Korištene tehnologije i alati      |          |               | 1.5       | 1        | 5       |          | 0.5        |
 | Ispitivanje programskog rješenja   |          |               |           |          |         |          |            |
 | Dijagram razmještaja               |          |               |           |          |         |          |            |
@@ -133,8 +133,8 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Dnevnik sastajanja                 |          |               |           | 0.5      |         |          |            |
 | Zaključak i budući rad             |          |               |           |          |         |          |            |
 | Popis literature                   |          |               |           | 0.1      |         |          |            |
-| Backend                            |          |               |           |          | 10      |    20    | 1          |
-| Frontend                           |          |               | 12        |          |         |          | 15         |
+| Backend                            |          |               | 3         |          | 10      |    20    | 1          |
+| Frontend                           |          |               | 45        |          |         |          | 15         |
 | Izrada baze podataka               | 0.5      | 4             |           |          |         |          |            |
 | Spajanje s bazom podataka          | 0.5      |               |           |          | 5       |    1     |  0.5       |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
