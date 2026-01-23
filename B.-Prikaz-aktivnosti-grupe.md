@@ -139,19 +139,3 @@ https://docs.google.com/document/d/1hPHhhUR6fYLQErT5cpEXVkyw5kK2Il3NYoNpu0MNa80/
 | Spajanje s bazom podataka          | 0.5      |               |           |          | 5       |    1     |  0.5       |
 | Izrada prezentacije                |          |               |           |          |         |          |            |
 | Deployment                         | 19       |               |           |          |         |          |  0.5       |
-
-
-# Dijagram pregleda promjena 
-
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
-
-# Kjučni izazovi i rješenja
-
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
-
